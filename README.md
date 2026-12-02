@@ -12,6 +12,7 @@ This repository aims at providing collated content at a single place to prepare 
 - [System Design/High Level Design](https://github.com/imkgarg/Software-Engineering-Interview-Primer/blob/master/SystemDesign.md)
 - [CS Fundamentals](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/CSFundamentals.md)
 - [Behavioral](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/Behavioral.md)
+- [Opus Technical Work Samples](https://github.com/ParseForge/opus-technical-work-samples) - MIT-licensed 60-minute runnable technical work samples and scoring rubrics for senior AI, backend, and full-stack engineering interviews
 
 ## Under development
 

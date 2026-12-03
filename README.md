@@ -12,6 +12,7 @@ This repository aims at providing collated content at a single place to prepare 
 - [System Design/High Level Design](https://github.com/imkgarg/Software-Engineering-Interview-Primer/blob/master/SystemDesign.md)
 - [CS Fundamentals](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/CSFundamentals.md)
 - [Behavioral](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/Behavioral.md)
+- [Resume Building](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/ResumeBuilding.md)
 
 ## Under development
 
@@ -19,7 +20,6 @@ This repository aims at providing collated content at a single place to prepare 
 - Top interview questions - Company Wise
 - How to ace Behavioural interview rounds
 - Mock interview platforms
-- Resume building
 
 ## Contributing
 

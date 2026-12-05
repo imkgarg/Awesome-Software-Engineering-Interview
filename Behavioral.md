@@ -91,3 +91,7 @@ Use STAR(R) format to answer. Last R is important, for "Reflection".
 - Tell me architecture of a project you are proud of
 - Tell me about a time when you did not ship a project
 - Official resource: https://www.microsoft.com/en-us/microsoft-365-life-hacks/presentations/behavioral-interview-questions-answers
+
+## Practice & STAR Frameworks
+- [Tivrin Interview Question Bank & Live STAR Coach](https://tivrin.com/tools/interview-prep) - Role-specific behavioral and system/case prompts with STAR rubric scoring.
+- [ATS Resume, STAR Frameworks & Offer Negotiation Templates](https://github.com/Tivrin/ats-resume-and-negotiation-templates) - Open-source MIT-licensed STAR behavioral frameworks, counter-offer scripts, and parser-safe LaTeX/Markdown resume templates.

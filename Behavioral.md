@@ -8,6 +8,8 @@
 - [How to Answer Behavioral Interview Questions - Video](https://youtu.be/RFqO4cZfp80)
 - https://in.indeed.com/career-advice/interviewing/behavioral-interview-questions
 
+- [Project-Story Evidence Guide](https://offerwoo.com/en/blog/project-story/) - Free, no-login guide for structuring technical project contributions and metrics in behavioral rounds (by OfferWoo).
+
 ## Questions
 
 ### Facebook/Meta

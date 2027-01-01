@@ -10,6 +10,7 @@ This repository aims at providing collated content at a single place to prepare 
 - [Top DSA interview questions - Companywise](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/CodingCompanyTopQuestions.md)
 - [Object Oriented Design/Low Level Design](https://github.com/imkgarg/Software-Engineering-Interview-Primer/blob/master/LowLevelDesign.md)
 - [System Design/High Level Design](https://github.com/imkgarg/Software-Engineering-Interview-Primer/blob/master/SystemDesign.md)
+  - [The HLD Round](https://www.faangplus.com/practice/hld/key-problems/foundation/topic-pages/system-design-foundations-what-hld-interviews-test) — A timed walkthrough for clarifying requirements, sketching an architecture, and explaining trade-offs.
 - [CS Fundamentals](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/CSFundamentals.md)
 - [Behavioral](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/Behavioral.md)
 

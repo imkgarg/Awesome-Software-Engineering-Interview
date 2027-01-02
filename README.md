@@ -12,6 +12,7 @@ This repository aims at providing collated content at a single place to prepare 
 - [System Design/High Level Design](https://github.com/imkgarg/Software-Engineering-Interview-Primer/blob/master/SystemDesign.md)
 - [CS Fundamentals](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/CSFundamentals.md)
 - [Behavioral](https://github.com/imkgarg/Awesome-Software-Engineering-Interview/blob/master/Behavioral.md)
+- [Worked interview answers - system design, behavioural and 230+ question breakdowns](https://github.com/clozo-ai/interview-prep-resources)
 
 ## Under development
 
